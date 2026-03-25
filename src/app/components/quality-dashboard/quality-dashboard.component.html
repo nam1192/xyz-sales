@@ -1,0 +1,95 @@
+<section>
+    <div class="header-section">
+        <div>
+            <h3>Quality Dashboard</h3>
+            <p>Defect rates, compliance & operational quality metrics</p>
+        </div>
+        <div class="filter-dropdown">
+            <mat-form-field style="width:80%;" class="select-input-field">
+                <mat-select [(value)]="selectedOutlet" placeholder="Outlets">
+                    <mat-option *ngFor="let outlet of outletTypes" [value]="outlet">
+                        {{ outlet }}
+                    </mat-option>
+                </mat-select>
+            </mat-form-field>
+            <mat-form-field style="width:80%;" class="select-input-field">
+                <mat-select [(value)]="selectedMonth" placeholder="Months">
+                    <mat-option *ngFor="let month of monthTypes" [value]="month">
+                        {{ month }}
+                    </mat-option>
+                </mat-select>
+            </mat-form-field>
+        </div>
+    </div>
+    <div class="row filter-cards">
+        <div class="col-sm-2 mb-3 mb-sm-0">
+            <div class="card">
+                <div class="card-body">
+                    <p class="card-text">Avg Defect Rate</p>
+                    <h3 class="card-title">1.12 %</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-2">
+            <div class="card">
+                <div class="card-body">
+                    <p class="card-text">Avg Return Rate</p>
+                    <h3 class="card-title">2.28 %</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-2">
+            <div class="card">
+                <div class="card-body">
+                    <p class="card-text">Total Complaints</p>
+                    <h3 class="card-title">5565</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-2">
+            <div class="card">
+                <div class="card-body">
+                    <p class="card-text">Order Fulfillment</p>
+                    <h3 class="card-title">91.5 %</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-2">
+            <div class="card">
+                <div class="card-body">
+                    <p class="card-text">Audit Compliance</p>
+                    <h3 class="card-title">87.1 </h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-2">
+            <div class="card">
+                <div class="card-body">
+                    <p class="card-text">Supplier Compliance</p>
+                    <h3 class="card-title">97.2 %</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="sales-details">
+        <div class="card">
+  <div class="card-body">
+    <iframe class="image-url" 
+        src="https://public.tableau.com/views/MonthlyDefect-ReturnRateGraph/QualityGraph2?:embed=true&:showVizHome=no">
+    </iframe>
+  </div>
+</div><div class="card">
+  <div class="card-body">
+    <iframe class="image-url" 
+        src="https://public.tableau.com/views/OutletComplianceGraph/QualityGraph1?:embed=true&:showVizHome=no">
+    </iframe>
+  </div>
+</div>
+<div>
+        <iframe class="image-url" 
+        src="https://public.tableau.com/views/QualityDashboard_17743747076820/QualityDashboard?:embed=true&:showVizHome=no">
+    </iframe>
+    </div>
+    </div>
+</section>

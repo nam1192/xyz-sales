@@ -1,0 +1,57 @@
+.header-section{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    
+    .filter-dropdown{
+        display: flex;
+        gap: 20px;
+    }
+
+    button{
+        background-color: #DB3069;
+        color: #f2f2f2;
+    }
+}
+.filter-cards{
+    margin: 10px;
+
+    .card{
+        box-shadow: 0px 2px #e4e3e3;
+        transition: transform .10s; 
+
+        .card-text{
+            font-size: 16px;
+            font-weight: 500;
+            color: #004975;
+        }
+        .card-title{
+            color: #18837E;
+        }
+    }
+    .card:hover{
+        transform: scale(1.03);
+    }
+}
+.sales-details{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin: 15px 22px;
+
+    .card{
+        height: auto;
+        min-height: 300px;
+        width: 50%;
+        box-shadow: 1px 3px #e4e3e3;
+        transition: transform .2s; 
+
+        .image-url{
+            width: 500px;
+            height: 500px;
+        }
+    }
+    .card:hover{
+        transform: scale(1.02);
+    }
+}

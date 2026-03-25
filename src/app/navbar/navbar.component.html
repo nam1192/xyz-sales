@@ -1,0 +1,62 @@
+<nav class="custom-navbar">
+  <div class="navbar-container" [class.hide]="!showNavItems">
+    <span class="image-text">
+      <img src="/xyz_Logo.png" alt="logo" class="logo-img">
+      <p class="logo-text">XYZ Retail</p>
+    </span>
+
+    <div class="nav-content">
+      <ul class="navbar-items">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="" routerLinkActive="active-link" 
+          [routerLinkActiveOptions]="{ exact: true }">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/sales"  routerLink="/sales"
+         routerLinkActive="active-link">Sales Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/quality" routerLink="/quality"
+      routerLinkActive="active-link">Quality Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/about" routerLink="/about"
+      routerLinkActive="active-link">About</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Collapsed state: just show logo/icon -->
+  <div class="nav-collapsed" [class.hide]="showNavItems">
+    <img src="/xyz_Logo.png" alt="logo" class="collapsed-logo">
+  </div>
+</nav>
+
+
+<!-- <nav class="navbar-expand-lg bg-body-tertiary">
+  <div *ngIf="showNavItems" class="navbar-container">
+    <span class="image-text">
+      <img src="/xyz_Logo.png" alt="logo" class="logo-img">
+      <p class="logo-text">XYZ Retail</p>
+    </span>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-items">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/sales">Sales Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/quality">Quality Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/about">About</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div *ngIf="!showNavItems" class="nav-collapsed"></div>
+</nav> -->

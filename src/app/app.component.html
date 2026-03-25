@@ -1,0 +1,28 @@
+<div class="app-container">
+  <div class="left-container" [class.collapsed]="isCollapsed">
+    
+    <app-navbar [showNavItems]="!isCollapsed"></app-navbar>
+
+    <!-- Toggle Button -->
+    <div class="toggle-btn" (click)="toggleNavbar()">
+      <img 
+        [src]="isCollapsed ? '/arrow-right.png' : '/arrow-left.png'" 
+        alt="toggle"
+        class="arrow-icon">
+    </div>
+
+  </div>
+
+  <div class="right-container" [class.expanded]="isCollapsed">
+    <div class="header">
+      <h6>XYZ Retail Chain — Analytics Portal</h6>
+    </div>
+    <router-outlet></router-outlet>
+  </div>
+</div>
+
+<!-- <div class="footer">
+  <p>© Copyrights Reserved - 2026</p>
+</div> -->
+
+<!-- https://preview--xyz-insight-hub.lovable.app/about -->

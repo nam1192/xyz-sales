@@ -1,0 +1,107 @@
+.home-container {
+    padding: 15px;
+
+    .intro-container{
+        background-color: #004975;
+        color: #f2f2f2;
+        padding: 15px;
+        margin-left: 12px;
+        border-radius: 8px;
+        .intro-text{
+            display: flex;
+            flex-direction: row;
+            gap: 50px;
+        }
+        .sub-title{
+            margin-left: 162px;
+        }
+        img{
+            width:110px;
+            height: 60px;
+        }
+    }
+
+    .analytics-info{
+        display: flex;
+        flex-direction: row;
+        .info-box{
+            display: flex;
+            flex-direction: row;
+            background-color: #f2f2f2;
+            color: #004975;
+            box-shadow: 1px 3px #e4e3e3;
+            padding: 15px;
+            margin-left: 12px;
+            border-radius: 8px;
+            margin-top: 15px;
+            width: 25%;
+            height: 110px;
+            transition: transform .10s; 
+
+            img{
+                width: 40px;
+                height: 40px;
+                margin-top: 10px;
+            }
+            span{
+                display: flex;
+                flex-direction: row;
+                margin-left: 30px;
+                font-size: 20px;
+            }
+            .title{
+                font-size: 23px;
+                font-weight: 600;
+                padding-top: 20px;
+                color: #18837E;
+            }
+        }
+        .info-box:hover{
+            transform: scale(1.03);
+        }
+    }
+
+    .analytics-scores{
+        display: flex;
+        flex-direction: row;
+        .score-box{
+            background-color: #f2f2f2;
+            color: #004975;
+            box-shadow: 1px 3px #e4e3e3;
+            padding: 15px;
+            margin-left: 12px;
+            border-radius: 8px;
+            margin-top: 15px;
+            width: 50%;
+            height: 200px;
+            display: flex;
+            flex-direction: row;
+            transition: transform .10s; 
+
+             img{
+                width: 40px;
+                height: 40px;
+                margin-top: 10px;
+            }
+            span{
+                display: flex;
+                flex-direction: row;
+                margin-left: 30px;
+                font-size: 18px;
+                padding-top: 15px;
+            }
+            .title{
+                font-size: 20px;
+                font-weight: 600;
+            }
+            button{
+                margin: 30px;
+                background-color: #DB3069;
+                color: #f2f2f2;
+            }
+        }
+        .score-box:hover{
+            transform: scale(1.03);
+        }
+    }
+}
